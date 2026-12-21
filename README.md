@@ -49,5 +49,12 @@ Working prototype. BLE pairing and cursor movement tested successfully.
 - Rechargeable battery integration
 - Compact enclosure design
 
+### Block Diagram
+![Block Diagram](Block_Diagram/block_diagram.png)
+
+### Circuit Diagram
+![Circuit Diagram](Circuit_Diagram/circuit_diagram.png)
+
 ## Author
+Piyush Bhardwaj
 B.Tech Electronics and Communication Engineering Project
